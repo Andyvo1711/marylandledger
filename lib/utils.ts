@@ -3,7 +3,7 @@ export const SITE_TAGLINE = "Maryland's Stories. Every Day.";
 export const PLACEHOLDER_IMAGE = "/placeholder-image.svg";
 
 export function getSiteUrl(): string {
-  return process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  return process.env.NEXT_PUBLIC_SITE_URL || "https://www.marylandledger.info";
 }
 
 export function safeImage(value: string | undefined | null): string {
