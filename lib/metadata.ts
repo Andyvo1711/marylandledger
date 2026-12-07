@@ -37,9 +37,6 @@ export function buildBaseMetadata(): Metadata {
       description:
         "Maryland Ledger delivers daily news, politics, business, lifestyle, travel, and sports coverage from across the state of Maryland.",
     },
-    icons: {
-      icon: "/favicon.ico",
-    },
   };
 }
 
