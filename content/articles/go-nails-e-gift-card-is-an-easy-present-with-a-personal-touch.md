@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-is-an-easy-present-with-a-personal-touch"
 excerpt: "Personal yet easy, a gift of beauty and self-care helps when you are unsure what someone wants."
 category: "business"
 date: "2026-12-17"
-image: "/images/go-nails-e-gift-card-b2c.jpg"
+image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
 ---

@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-an-affordable-digital-alternative-for-nail-salon-gif
 excerpt: "Skipping the printed card can save upfront costs while a digital gift card helps a nail salon improve cash flow, retain clients and win new ones."
 category: "business"
 date: "2026-11-23"
-image: "/images/go-nails-e-gift-card-b2b.jpg"
+image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
 ---
