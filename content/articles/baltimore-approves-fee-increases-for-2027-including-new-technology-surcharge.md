@@ -6,7 +6,7 @@ category: "politics"
 date: "2026-12-17"
 author: "Maryland Ledger Staff"
 image: "/images/baltimore-approves-fee-increases-for-2027-including-new-technology-surcharge.jpg"
-featured: false
+featured: true
 breaking: false
 tags:
   - "Baltimore"
