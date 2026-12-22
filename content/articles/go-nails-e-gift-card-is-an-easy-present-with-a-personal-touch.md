@@ -15,6 +15,8 @@ You want to show appreciation without picking something too specific or somethin
 
 With the Go Nails E-Gift Card, a digital card for nail salons, the recipient enjoys both care and choice.
 
+Think of this as an early note for the holiday season ahead, when calendars fill up and good gift ideas are harder to come by.
+
 ## Indulgent and Useful
 
 Well-groomed nails and a restful visit bring everyday comfort that is easy to value.
